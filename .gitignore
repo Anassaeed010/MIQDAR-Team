@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Office temp / lock files
+~$*
+*.tmp
+.~lock.*
+
+# draw.io backups
+*.drawio.bkp
+*.bkp
+
+# Python (for later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Node (for later)
+node_modules/
+dist/
+build/
+
+# Data: keep raw datasets out of git unless agreed
+data/raw/
