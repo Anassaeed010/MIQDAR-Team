@@ -1,0 +1,78 @@
+{
+  "coverage": {
+    "train_projects": 399,
+    "train_50_300": 248,
+    "train_70_95": 40
+  },
+  "results": {
+    "size_only": [
+      {
+        "model": "GB — جهد خام",
+        "distinct_values_50_300": 31,
+        "pred_74": 1388.0,
+        "pred_90": 1388.0,
+        "same_74_90": true,
+        "change_74_to_90_pct": 0.0,
+        "decreases_when_size_grows": 11
+      },
+      {
+        "model": "GB — لوغاريتم الجهد",
+        "distinct_values_50_300": 79,
+        "pred_74": 1245.1,
+        "pred_90": 810.2,
+        "same_74_90": false,
+        "change_74_to_90_pct": -34.9,
+        "decreases_when_size_grows": 33
+      },
+      {
+        "model": "HistGB مقيّد — لوغاريتم",
+        "distinct_values_50_300": 11,
+        "pred_74": 904.7,
+        "pred_90": 904.7,
+        "same_74_90": true,
+        "change_74_to_90_pct": 0.0,
+        "decreases_when_size_grows": 0
+      },
+      {
+        "model": "معادلة أسية (log-log)",
+        "distinct_values_50_300": 251,
+        "pred_74": 756.6,
+        "pred_90": 881.4,
+        "same_74_90": false,
+        "change_74_to_90_pct": 16.5,
+        "decreases_when_size_grows": 0,
+        "a": 26.35,
+        "b": 0.78
+      }
+    ],
+    "all_allowed": [
+      {
+        "model": "GB — جهد خام",
+        "distinct_values_50_300": 8,
+        "pred_74": 1366.8,
+        "pred_90": 1366.8,
+        "same_74_90": true,
+        "change_74_to_90_pct": 0.0,
+        "decreases_when_size_grows": 1
+      },
+      {
+        "model": "GB — لوغاريتم الجهد",
+        "distinct_values_50_300": 19,
+        "pred_74": 1159.6,
+        "pred_90": 1159.6,
+        "same_74_90": true,
+        "change_74_to_90_pct": 0.0,
+        "decreases_when_size_grows": 4
+      },
+      {
+        "model": "HistGB مقيّد — لوغاريتم",
+        "distinct_values_50_300": 22,
+        "pred_74": 798.5,
+        "pred_90": 808.3,
+        "same_74_90": false,
+        "change_74_to_90_pct": 1.2,
+        "decreases_when_size_grows": 0
+      }
+    ]
+  }
+}

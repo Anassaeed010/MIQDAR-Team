@@ -12,6 +12,8 @@ pip install -r requirements.txt
 python -m pytest -q            # اختبارات السياسات
 python runs/E0_chain.py        # E0: الحاسبة تعيد مثال الفصل الأول
 python runs/D0_profile_china.py  # D0: فحص بيانات China (يحتاج data/raw/china.arff)
+python runs/E1_size_sensitivity.py  # E1: هل يتغير التقدير مع الحجم؟
+python runs/E2_accuracy.py          # E2: هل التقدير دقيق على مشاريع لم يرها؟
 ```
 
 ## الهيكل
