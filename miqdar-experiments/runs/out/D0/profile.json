@@ -1,0 +1,88 @@
+{
+  "md5": "e3782d76345c9fd863efa3eafedf7f3e",
+  "md5_matches_published": true,
+  "rows": 499,
+  "columns": [
+    "ID",
+    "AFP",
+    "Input",
+    "Output",
+    "Enquiry",
+    "File",
+    "Interface",
+    "Added",
+    "Changed",
+    "Deleted",
+    "PDR_AFP",
+    "PDR_UFP",
+    "NPDR_AFP",
+    "NPDU_UFP",
+    "Resource",
+    "Dev.Type",
+    "Duration",
+    "N_effort",
+    "Effort"
+  ],
+  "target": "Effort",
+  "leaky_columns_excluded_from_inputs": [
+    "PDR_AFP",
+    "PDR_UFP",
+    "NPDR_AFP",
+    "NPDU_UFP",
+    "Duration",
+    "N_effort"
+  ],
+  "allowed_input_columns": [
+    "AFP",
+    "Input",
+    "Output",
+    "Enquiry",
+    "File",
+    "Interface",
+    "Added",
+    "Changed",
+    "Deleted",
+    "Resource",
+    "Dev.Type"
+  ],
+  "effort_hours": {
+    "min": 26.0,
+    "median": 1829.0,
+    "mean": 3921.0,
+    "max": 54620.0,
+    "skew": 3.93,
+    "skew_of_log": 0.07
+  },
+  "size_afp": {
+    "min": 9.0,
+    "median": 215.0,
+    "mean": 486.9,
+    "max": 17518.0
+  },
+  "small_projects": {
+    "<= 100": 125,
+    "<= 200": 238,
+    "<= 300": 324,
+    "<= 500": 394
+  },
+  "afp_equals_sum_of_5_parts": {
+    "parts": [
+      "Input",
+      "Output",
+      "Enquiry",
+      "File",
+      "Interface"
+    ],
+    "share_exact": 0.132,
+    "median_ratio_afp_to_parts": 1.014
+  },
+  "hours_per_point": {
+    "median": 8.13,
+    "p10": 2.12,
+    "p90": 24.65
+  },
+  "power_law_fit_all_data": {
+    "a": 27.141,
+    "b": 0.768
+  }
+}
