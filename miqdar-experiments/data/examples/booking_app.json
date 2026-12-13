@@ -1,0 +1,21 @@
+{
+  "name": "تطبيق حجز مواعيد (مثال توضيحي، ليس عدًّا لوثيقة حقيقية)",
+  "functions": [
+    {"id": "R0", "name": "مقدمة الوثيقة", "kind": "not_requirement"},
+    {"id": "R1", "name": "بيانات المستخدمين", "kind": "functional", "type": "ILF", "complexity": null},
+    {"id": "R2", "name": "بيانات المواعيد", "kind": "functional", "type": "ILF", "complexity": "average"},
+    {"id": "R3", "name": "بيانات الخدمات", "kind": "functional", "type": "ILF", "complexity": null},
+    {"id": "R4", "name": "بوابة الدفع", "kind": "functional", "type": "EIF", "complexity": null},
+    {"id": "R5", "name": "تسجيل مستخدم", "kind": "functional", "type": "EI", "complexity": null},
+    {"id": "R6", "name": "حجز موعد", "kind": "functional", "type": "EI", "complexity": "high"},
+    {"id": "R7", "name": "إلغاء موعد", "kind": "functional", "type": "EI", "complexity": null},
+    {"id": "R8", "name": "إضافة خدمة", "kind": "functional", "type": "EI", "complexity": null},
+    {"id": "R9", "name": "تأكيد الحجز", "kind": "functional", "type": "EO", "complexity": null},
+    {"id": "R10", "name": "التقرير اليومي", "kind": "functional", "type": "EO", "complexity": null},
+    {"id": "R11", "name": "عرض جدول اليوم", "kind": "functional", "type": "EQ", "complexity": null},
+    {"id": "R12", "name": "البحث في الخدمات", "kind": "functional", "type": "EQ", "complexity": null},
+    {"id": "R13", "name": "حجز موعد (مكرر في قسم آخر)", "kind": "functional", "type": "EI", "duplicate_of": "R6"},
+    {"id": "R14", "name": "تشفير كلمات المرور", "kind": "non_functional"},
+    {"id": "R15", "name": "اقتراح أفضل موعد بالذكاء الاصطناعي", "kind": "functional", "type": null}
+  ]
+}

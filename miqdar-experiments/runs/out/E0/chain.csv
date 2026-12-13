@@ -1,0 +1,7 @@
+﻿sizing,effort_model,ufp,hours,cost_sar,min_weeks,weeks_with_buffer,assumed_steps
+ifpug,rate_5h,65,325,42900,6.5,8.5,14
+ifpug,power_appA,65,686.1,90568,13.7,15.7,13
+nesma_estimated,rate_5h,60,300,39600,6.0,8.0,4
+nesma_estimated,power_appA,60,644.3,85046,12.9,14.9,3
+nesma_indicative,rate_5h,120,600,79200,12.0,14.0,4
+nesma_indicative,power_appA,120,1110.9,146643,22.2,24.2,3

@@ -1,0 +1,1950 @@
+{
+  "ch1_check": {
+    "cost": 47520.0,
+    "expected_cost": 47520,
+    "cost_ok": true,
+    "min_weeks": 7.2,
+    "expected_min_weeks": 7.2,
+    "weeks_ok": true,
+    "weeks_with_buffer": 9.2
+  },
+  "chain": [
+    {
+      "sizing": "ifpug",
+      "effort_model": "rate_5h",
+      "ufp": 65,
+      "hours": 325,
+      "cost_sar": 42900,
+      "min_weeks": 6.5,
+      "weeks_with_buffer": 8.5,
+      "assumed_steps": 14
+    },
+    {
+      "sizing": "ifpug",
+      "effort_model": "power_appA",
+      "ufp": 65,
+      "hours": 686.1,
+      "cost_sar": 90568,
+      "min_weeks": 13.7,
+      "weeks_with_buffer": 15.7,
+      "assumed_steps": 13
+    },
+    {
+      "sizing": "nesma_estimated",
+      "effort_model": "rate_5h",
+      "ufp": 60,
+      "hours": 300,
+      "cost_sar": 39600,
+      "min_weeks": 6.0,
+      "weeks_with_buffer": 8.0,
+      "assumed_steps": 4
+    },
+    {
+      "sizing": "nesma_estimated",
+      "effort_model": "power_appA",
+      "ufp": 60,
+      "hours": 644.3,
+      "cost_sar": 85046,
+      "min_weeks": 12.9,
+      "weeks_with_buffer": 14.9,
+      "assumed_steps": 3
+    },
+    {
+      "sizing": "nesma_indicative",
+      "effort_model": "rate_5h",
+      "ufp": 120,
+      "hours": 600,
+      "cost_sar": 79200,
+      "min_weeks": 12.0,
+      "weeks_with_buffer": 14.0,
+      "assumed_steps": 4
+    },
+    {
+      "sizing": "nesma_indicative",
+      "effort_model": "power_appA",
+      "ufp": 120,
+      "hours": 1110.9,
+      "cost_sar": 146643,
+      "min_weeks": 22.2,
+      "weeks_with_buffer": 24.2,
+      "assumed_steps": 3
+    }
+  ],
+  "traces": {
+    "ifpug|rate_5h": {
+      "sizing": {
+        "value": 65,
+        "steps": [
+          {
+            "link": 1,
+            "rule": "ليس متطلبًا: يُستبعد",
+            "inputs": {
+              "id": "R0"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R1",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF average = 10",
+            "inputs": {
+              "id": "R2",
+              "type": "ILF",
+              "complexity": "average"
+            },
+            "output": 10,
+            "source": "IFPUG",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R3",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EIF low = 5",
+            "inputs": {
+              "id": "R4",
+              "type": "EIF",
+              "complexity": "low"
+            },
+            "output": 5,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R5",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI high = 6",
+            "inputs": {
+              "id": "R6",
+              "type": "EI",
+              "complexity": "high"
+            },
+            "output": 6,
+            "source": "IFPUG",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R7",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R8",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EO average = 5",
+            "inputs": {
+              "id": "R9",
+              "type": "EO",
+              "complexity": "average"
+            },
+            "output": 5,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EO average = 5",
+            "inputs": {
+              "id": "R10",
+              "type": "EO",
+              "complexity": "average"
+            },
+            "output": 5,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EQ average = 4",
+            "inputs": {
+              "id": "R11",
+              "type": "EQ",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EQ average = 4",
+            "inputs": {
+              "id": "R12",
+              "type": "EQ",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "مكرر من R6: يُعدّ مرة واحدة",
+            "inputs": {
+              "id": "R13"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "غير وظيفي: خارج UFP، يُحال لطبقة التعديل",
+            "inputs": {
+              "id": "R14"
+            },
+            "output": 0,
+            "source": "IFPUG: الحجم الوظيفي يقيس الوظائف فقط",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "نوع الوظيفة غير معروف: معلّق للاستيضاح، غير محتسب",
+            "inputs": {
+              "id": "R15"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": "يظهر في مستوى 'غير قابل للتقدير'"
+          },
+          {
+            "link": 2,
+            "rule": "UFP = مجموع الأوزان",
+            "inputs": {
+              "method": "ifpug"
+            },
+            "output": 65,
+            "source": "ifpug",
+            "assumption": false,
+            "note": ""
+          }
+        ],
+        "warnings": [
+          "1 وظيفة معلّقة غير محتسبة: ['R15']"
+        ],
+        "details": {
+          "excluded": [
+            "R0",
+            "R13"
+          ],
+          "unresolved": [
+            "R15"
+          ],
+          "to_adjustment": [
+            "R14"
+          ]
+        }
+      },
+      "effort": {
+        "value": 325,
+        "steps": [
+          {
+            "link": 3,
+            "rule": "65 × 5 س/نقطة",
+            "inputs": {
+              "ufp": 65,
+              "hours_per_fp": 5
+            },
+            "output": 325,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "cost": {
+        "value": 42900.0,
+        "steps": [
+          {
+            "link": 4,
+            "rule": "325 س × 120 ريال",
+            "inputs": {
+              "hours": 325,
+              "rate": 120
+            },
+            "output": 39000,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 4,
+            "rule": "+ مصاريف 10%",
+            "inputs": {
+              "labor": 39000,
+              "overhead": 0.1
+            },
+            "output": 42900.0,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "duration": {
+        "value": {
+          "min_weeks": 6.5,
+          "weeks_with_buffer": 8.5
+        },
+        "steps": [
+          {
+            "link": 5,
+            "rule": "325 س ÷ 50 س/أسبوع",
+            "inputs": {
+              "hours": 325,
+              "weekly_capacity": 50
+            },
+            "output": 6.5,
+            "source": "مدخل المستخدم",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 5,
+            "rule": "+ هامش 2 أسبوع",
+            "inputs": {
+              "min_weeks": 6.5
+            },
+            "output": 8.5,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      }
+    },
+    "ifpug|power_appA": {
+      "sizing": {
+        "value": 65,
+        "steps": [
+          {
+            "link": 1,
+            "rule": "ليس متطلبًا: يُستبعد",
+            "inputs": {
+              "id": "R0"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R1",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF average = 10",
+            "inputs": {
+              "id": "R2",
+              "type": "ILF",
+              "complexity": "average"
+            },
+            "output": 10,
+            "source": "IFPUG",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R3",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EIF low = 5",
+            "inputs": {
+              "id": "R4",
+              "type": "EIF",
+              "complexity": "low"
+            },
+            "output": 5,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R5",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI high = 6",
+            "inputs": {
+              "id": "R6",
+              "type": "EI",
+              "complexity": "high"
+            },
+            "output": 6,
+            "source": "IFPUG",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R7",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R8",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EO average = 5",
+            "inputs": {
+              "id": "R9",
+              "type": "EO",
+              "complexity": "average"
+            },
+            "output": 5,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EO average = 5",
+            "inputs": {
+              "id": "R10",
+              "type": "EO",
+              "complexity": "average"
+            },
+            "output": 5,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EQ average = 4",
+            "inputs": {
+              "id": "R11",
+              "type": "EQ",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EQ average = 4",
+            "inputs": {
+              "id": "R12",
+              "type": "EQ",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "افتراض: تعقيد NESMA الافتراضي",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "مكرر من R6: يُعدّ مرة واحدة",
+            "inputs": {
+              "id": "R13"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "غير وظيفي: خارج UFP، يُحال لطبقة التعديل",
+            "inputs": {
+              "id": "R14"
+            },
+            "output": 0,
+            "source": "IFPUG: الحجم الوظيفي يقيس الوظائف فقط",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "نوع الوظيفة غير معروف: معلّق للاستيضاح، غير محتسب",
+            "inputs": {
+              "id": "R15"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": "يظهر في مستوى 'غير قابل للتقدير'"
+          },
+          {
+            "link": 2,
+            "rule": "UFP = مجموع الأوزان",
+            "inputs": {
+              "method": "ifpug"
+            },
+            "output": 65,
+            "source": "ifpug",
+            "assumption": false,
+            "note": ""
+          }
+        ],
+        "warnings": [
+          "1 وظيفة معلّقة غير محتسبة: ['R15']"
+        ],
+        "details": {
+          "excluded": [
+            "R0",
+            "R13"
+          ],
+          "unresolved": [
+            "R15"
+          ],
+          "to_adjustment": [
+            "R14"
+          ]
+        }
+      },
+      "effort": {
+        "value": 686.1218350232582,
+        "steps": [
+          {
+            "link": 3,
+            "rule": "25.79 × 65^0.786",
+            "inputs": {
+              "ufp": 65,
+              "a": 25.79,
+              "b": 0.786
+            },
+            "output": 686.1218350232582,
+            "source": "الملحق A (أُعيد بناؤه، 10 ديسمبر)",
+            "assumption": false,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "cost": {
+        "value": 90568.0822230701,
+        "steps": [
+          {
+            "link": 4,
+            "rule": "686.122 س × 120 ريال",
+            "inputs": {
+              "hours": 686.1218350232582,
+              "rate": 120
+            },
+            "output": 82334.62020279099,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 4,
+            "rule": "+ مصاريف 10%",
+            "inputs": {
+              "labor": 82334.62020279099,
+              "overhead": 0.1
+            },
+            "output": 90568.0822230701,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "duration": {
+        "value": {
+          "min_weeks": 13.722436700465163,
+          "weeks_with_buffer": 15.722436700465163
+        },
+        "steps": [
+          {
+            "link": 5,
+            "rule": "686.122 س ÷ 50 س/أسبوع",
+            "inputs": {
+              "hours": 686.1218350232582,
+              "weekly_capacity": 50
+            },
+            "output": 13.722436700465163,
+            "source": "مدخل المستخدم",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 5,
+            "rule": "+ هامش 2 أسبوع",
+            "inputs": {
+              "min_weeks": 13.722436700465163
+            },
+            "output": 15.722436700465163,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      }
+    },
+    "nesma_estimated|rate_5h": {
+      "sizing": {
+        "value": 60,
+        "steps": [
+          {
+            "link": 1,
+            "rule": "ليس متطلبًا: يُستبعد",
+            "inputs": {
+              "id": "R0"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R1",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R2",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R3",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EIF low = 5",
+            "inputs": {
+              "id": "R4",
+              "type": "EIF",
+              "complexity": "low"
+            },
+            "output": 5,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R5",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R6",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R7",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R8",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EO average = 5",
+            "inputs": {
+              "id": "R9",
+              "type": "EO",
+              "complexity": "average"
+            },
+            "output": 5,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EO average = 5",
+            "inputs": {
+              "id": "R10",
+              "type": "EO",
+              "complexity": "average"
+            },
+            "output": 5,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EQ average = 4",
+            "inputs": {
+              "id": "R11",
+              "type": "EQ",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EQ average = 4",
+            "inputs": {
+              "id": "R12",
+              "type": "EQ",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "مكرر من R6: يُعدّ مرة واحدة",
+            "inputs": {
+              "id": "R13"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "غير وظيفي: خارج UFP، يُحال لطبقة التعديل",
+            "inputs": {
+              "id": "R14"
+            },
+            "output": 0,
+            "source": "IFPUG: الحجم الوظيفي يقيس الوظائف فقط",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "نوع الوظيفة غير معروف: معلّق للاستيضاح، غير محتسب",
+            "inputs": {
+              "id": "R15"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": "يظهر في مستوى 'غير قابل للتقدير'"
+          },
+          {
+            "link": 2,
+            "rule": "UFP = مجموع الأوزان",
+            "inputs": {
+              "method": "nesma_estimated"
+            },
+            "output": 60,
+            "source": "nesma_estimated",
+            "assumption": false,
+            "note": ""
+          }
+        ],
+        "warnings": [
+          "1 وظيفة معلّقة غير محتسبة: ['R15']"
+        ],
+        "details": {
+          "excluded": [
+            "R0",
+            "R13"
+          ],
+          "unresolved": [
+            "R15"
+          ],
+          "to_adjustment": [
+            "R14"
+          ]
+        }
+      },
+      "effort": {
+        "value": 300,
+        "steps": [
+          {
+            "link": 3,
+            "rule": "60 × 5 س/نقطة",
+            "inputs": {
+              "ufp": 60,
+              "hours_per_fp": 5
+            },
+            "output": 300,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "cost": {
+        "value": 39600.0,
+        "steps": [
+          {
+            "link": 4,
+            "rule": "300 س × 120 ريال",
+            "inputs": {
+              "hours": 300,
+              "rate": 120
+            },
+            "output": 36000,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 4,
+            "rule": "+ مصاريف 10%",
+            "inputs": {
+              "labor": 36000,
+              "overhead": 0.1
+            },
+            "output": 39600.0,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "duration": {
+        "value": {
+          "min_weeks": 6.0,
+          "weeks_with_buffer": 8.0
+        },
+        "steps": [
+          {
+            "link": 5,
+            "rule": "300 س ÷ 50 س/أسبوع",
+            "inputs": {
+              "hours": 300,
+              "weekly_capacity": 50
+            },
+            "output": 6.0,
+            "source": "مدخل المستخدم",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 5,
+            "rule": "+ هامش 2 أسبوع",
+            "inputs": {
+              "min_weeks": 6.0
+            },
+            "output": 8.0,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      }
+    },
+    "nesma_estimated|power_appA": {
+      "sizing": {
+        "value": 60,
+        "steps": [
+          {
+            "link": 1,
+            "rule": "ليس متطلبًا: يُستبعد",
+            "inputs": {
+              "id": "R0"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R1",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R2",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "ILF low = 7",
+            "inputs": {
+              "id": "R3",
+              "type": "ILF",
+              "complexity": "low"
+            },
+            "output": 7,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EIF low = 5",
+            "inputs": {
+              "id": "R4",
+              "type": "EIF",
+              "complexity": "low"
+            },
+            "output": 5,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R5",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R6",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R7",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EI average = 4",
+            "inputs": {
+              "id": "R8",
+              "type": "EI",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EO average = 5",
+            "inputs": {
+              "id": "R9",
+              "type": "EO",
+              "complexity": "average"
+            },
+            "output": 5,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EO average = 5",
+            "inputs": {
+              "id": "R10",
+              "type": "EO",
+              "complexity": "average"
+            },
+            "output": 5,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EQ average = 4",
+            "inputs": {
+              "id": "R11",
+              "type": "EQ",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "EQ average = 4",
+            "inputs": {
+              "id": "R12",
+              "type": "EQ",
+              "complexity": "average"
+            },
+            "output": 4,
+            "source": "NESMA تقديري (ISO/IEC 24570)",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "مكرر من R6: يُعدّ مرة واحدة",
+            "inputs": {
+              "id": "R13"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "غير وظيفي: خارج UFP، يُحال لطبقة التعديل",
+            "inputs": {
+              "id": "R14"
+            },
+            "output": 0,
+            "source": "IFPUG: الحجم الوظيفي يقيس الوظائف فقط",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "نوع الوظيفة غير معروف: معلّق للاستيضاح، غير محتسب",
+            "inputs": {
+              "id": "R15"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": "يظهر في مستوى 'غير قابل للتقدير'"
+          },
+          {
+            "link": 2,
+            "rule": "UFP = مجموع الأوزان",
+            "inputs": {
+              "method": "nesma_estimated"
+            },
+            "output": 60,
+            "source": "nesma_estimated",
+            "assumption": false,
+            "note": ""
+          }
+        ],
+        "warnings": [
+          "1 وظيفة معلّقة غير محتسبة: ['R15']"
+        ],
+        "details": {
+          "excluded": [
+            "R0",
+            "R13"
+          ],
+          "unresolved": [
+            "R15"
+          ],
+          "to_adjustment": [
+            "R14"
+          ]
+        }
+      },
+      "effort": {
+        "value": 644.2853034624806,
+        "steps": [
+          {
+            "link": 3,
+            "rule": "25.79 × 60^0.786",
+            "inputs": {
+              "ufp": 60,
+              "a": 25.79,
+              "b": 0.786
+            },
+            "output": 644.2853034624806,
+            "source": "الملحق A (أُعيد بناؤه، 10 ديسمبر)",
+            "assumption": false,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "cost": {
+        "value": 85045.66005704744,
+        "steps": [
+          {
+            "link": 4,
+            "rule": "644.285 س × 120 ريال",
+            "inputs": {
+              "hours": 644.2853034624806,
+              "rate": 120
+            },
+            "output": 77314.23641549767,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 4,
+            "rule": "+ مصاريف 10%",
+            "inputs": {
+              "labor": 77314.23641549767,
+              "overhead": 0.1
+            },
+            "output": 85045.66005704744,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "duration": {
+        "value": {
+          "min_weeks": 12.885706069249611,
+          "weeks_with_buffer": 14.885706069249611
+        },
+        "steps": [
+          {
+            "link": 5,
+            "rule": "644.285 س ÷ 50 س/أسبوع",
+            "inputs": {
+              "hours": 644.2853034624806,
+              "weekly_capacity": 50
+            },
+            "output": 12.885706069249611,
+            "source": "مدخل المستخدم",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 5,
+            "rule": "+ هامش 2 أسبوع",
+            "inputs": {
+              "min_weeks": 12.885706069249611
+            },
+            "output": 14.885706069249611,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      }
+    },
+    "nesma_indicative|rate_5h": {
+      "sizing": {
+        "value": 120,
+        "steps": [
+          {
+            "link": 1,
+            "rule": "ليس متطلبًا: يُستبعد",
+            "inputs": {
+              "id": "R0"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: ILF = 35",
+            "inputs": {
+              "id": "R1",
+              "type": "ILF"
+            },
+            "output": 35,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: ILF = 35",
+            "inputs": {
+              "id": "R2",
+              "type": "ILF"
+            },
+            "output": 35,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: ILF = 35",
+            "inputs": {
+              "id": "R3",
+              "type": "ILF"
+            },
+            "output": 35,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: EIF = 15",
+            "inputs": {
+              "id": "R4",
+              "type": "EIF"
+            },
+            "output": 15,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EI) لا تُعدّ",
+            "inputs": {
+              "id": "R5",
+              "type": "EI"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EI) لا تُعدّ",
+            "inputs": {
+              "id": "R6",
+              "type": "EI"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EI) لا تُعدّ",
+            "inputs": {
+              "id": "R7",
+              "type": "EI"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EI) لا تُعدّ",
+            "inputs": {
+              "id": "R8",
+              "type": "EI"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EO) لا تُعدّ",
+            "inputs": {
+              "id": "R9",
+              "type": "EO"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EO) لا تُعدّ",
+            "inputs": {
+              "id": "R10",
+              "type": "EO"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EQ) لا تُعدّ",
+            "inputs": {
+              "id": "R11",
+              "type": "EQ"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EQ) لا تُعدّ",
+            "inputs": {
+              "id": "R12",
+              "type": "EQ"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "مكرر من R6: يُعدّ مرة واحدة",
+            "inputs": {
+              "id": "R13"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "غير وظيفي: خارج UFP، يُحال لطبقة التعديل",
+            "inputs": {
+              "id": "R14"
+            },
+            "output": 0,
+            "source": "IFPUG: الحجم الوظيفي يقيس الوظائف فقط",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "نوع الوظيفة غير معروف: معلّق للاستيضاح، غير محتسب",
+            "inputs": {
+              "id": "R15"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": "يظهر في مستوى 'غير قابل للتقدير'"
+          },
+          {
+            "link": 2,
+            "rule": "UFP = مجموع الأوزان",
+            "inputs": {
+              "method": "nesma_indicative"
+            },
+            "output": 120,
+            "source": "nesma_indicative",
+            "assumption": false,
+            "note": ""
+          }
+        ],
+        "warnings": [
+          "1 وظيفة معلّقة غير محتسبة: ['R15']"
+        ],
+        "details": {
+          "excluded": [
+            "R0",
+            "R13"
+          ],
+          "unresolved": [
+            "R15"
+          ],
+          "to_adjustment": [
+            "R14"
+          ]
+        }
+      },
+      "effort": {
+        "value": 600,
+        "steps": [
+          {
+            "link": 3,
+            "rule": "120 × 5 س/نقطة",
+            "inputs": {
+              "ufp": 120,
+              "hours_per_fp": 5
+            },
+            "output": 600,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "cost": {
+        "value": 79200.0,
+        "steps": [
+          {
+            "link": 4,
+            "rule": "600 س × 120 ريال",
+            "inputs": {
+              "hours": 600,
+              "rate": 120
+            },
+            "output": 72000,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 4,
+            "rule": "+ مصاريف 10%",
+            "inputs": {
+              "labor": 72000,
+              "overhead": 0.1
+            },
+            "output": 79200.0,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "duration": {
+        "value": {
+          "min_weeks": 12.0,
+          "weeks_with_buffer": 14.0
+        },
+        "steps": [
+          {
+            "link": 5,
+            "rule": "600 س ÷ 50 س/أسبوع",
+            "inputs": {
+              "hours": 600,
+              "weekly_capacity": 50
+            },
+            "output": 12.0,
+            "source": "مدخل المستخدم",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 5,
+            "rule": "+ هامش 2 أسبوع",
+            "inputs": {
+              "min_weeks": 12.0
+            },
+            "output": 14.0,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      }
+    },
+    "nesma_indicative|power_appA": {
+      "sizing": {
+        "value": 120,
+        "steps": [
+          {
+            "link": 1,
+            "rule": "ليس متطلبًا: يُستبعد",
+            "inputs": {
+              "id": "R0"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: ILF = 35",
+            "inputs": {
+              "id": "R1",
+              "type": "ILF"
+            },
+            "output": 35,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: ILF = 35",
+            "inputs": {
+              "id": "R2",
+              "type": "ILF"
+            },
+            "output": 35,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: ILF = 35",
+            "inputs": {
+              "id": "R3",
+              "type": "ILF"
+            },
+            "output": 35,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: EIF = 15",
+            "inputs": {
+              "id": "R4",
+              "type": "EIF"
+            },
+            "output": 15,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EI) لا تُعدّ",
+            "inputs": {
+              "id": "R5",
+              "type": "EI"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EI) لا تُعدّ",
+            "inputs": {
+              "id": "R6",
+              "type": "EI"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EI) لا تُعدّ",
+            "inputs": {
+              "id": "R7",
+              "type": "EI"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EI) لا تُعدّ",
+            "inputs": {
+              "id": "R8",
+              "type": "EI"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EO) لا تُعدّ",
+            "inputs": {
+              "id": "R9",
+              "type": "EO"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EO) لا تُعدّ",
+            "inputs": {
+              "id": "R10",
+              "type": "EO"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EQ) لا تُعدّ",
+            "inputs": {
+              "id": "R11",
+              "type": "EQ"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 2,
+            "rule": "NESMA إرشادي: العمليات (EQ) لا تُعدّ",
+            "inputs": {
+              "id": "R12",
+              "type": "EQ"
+            },
+            "output": 0,
+            "source": "ISO/IEC 24570",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "مكرر من R6: يُعدّ مرة واحدة",
+            "inputs": {
+              "id": "R13"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "غير وظيفي: خارج UFP، يُحال لطبقة التعديل",
+            "inputs": {
+              "id": "R14"
+            },
+            "output": 0,
+            "source": "IFPUG: الحجم الوظيفي يقيس الوظائف فقط",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 1,
+            "rule": "نوع الوظيفة غير معروف: معلّق للاستيضاح، غير محتسب",
+            "inputs": {
+              "id": "R15"
+            },
+            "output": 0,
+            "source": "سياسة مقدار",
+            "assumption": false,
+            "note": "يظهر في مستوى 'غير قابل للتقدير'"
+          },
+          {
+            "link": 2,
+            "rule": "UFP = مجموع الأوزان",
+            "inputs": {
+              "method": "nesma_indicative"
+            },
+            "output": 120,
+            "source": "nesma_indicative",
+            "assumption": false,
+            "note": ""
+          }
+        ],
+        "warnings": [
+          "1 وظيفة معلّقة غير محتسبة: ['R15']"
+        ],
+        "details": {
+          "excluded": [
+            "R0",
+            "R13"
+          ],
+          "unresolved": [
+            "R15"
+          ],
+          "to_adjustment": [
+            "R14"
+          ]
+        }
+      },
+      "effort": {
+        "value": 1110.932831059761,
+        "steps": [
+          {
+            "link": 3,
+            "rule": "25.79 × 120^0.786",
+            "inputs": {
+              "ufp": 120,
+              "a": 25.79,
+              "b": 0.786
+            },
+            "output": 1110.932831059761,
+            "source": "الملحق A (أُعيد بناؤه، 10 ديسمبر)",
+            "assumption": false,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "cost": {
+        "value": 146643.13369988848,
+        "steps": [
+          {
+            "link": 4,
+            "rule": "1110.93 س × 120 ريال",
+            "inputs": {
+              "hours": 1110.932831059761,
+              "rate": 120
+            },
+            "output": 133311.93972717132,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          },
+          {
+            "link": 4,
+            "rule": "+ مصاريف 10%",
+            "inputs": {
+              "labor": 133311.93972717132,
+              "overhead": 0.1
+            },
+            "output": 146643.13369988848,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      },
+      "duration": {
+        "value": {
+          "min_weeks": 22.21865662119522,
+          "weeks_with_buffer": 24.21865662119522
+        },
+        "steps": [
+          {
+            "link": 5,
+            "rule": "1110.93 س ÷ 50 س/أسبوع",
+            "inputs": {
+              "hours": 1110.932831059761,
+              "weekly_capacity": 50
+            },
+            "output": 22.21865662119522,
+            "source": "مدخل المستخدم",
+            "assumption": false,
+            "note": ""
+          },
+          {
+            "link": 5,
+            "rule": "+ هامش 2 أسبوع",
+            "inputs": {
+              "min_weeks": 22.21865662119522
+            },
+            "output": 24.21865662119522,
+            "source": "افتراض",
+            "assumption": true,
+            "note": ""
+          }
+        ],
+        "warnings": [],
+        "details": {}
+      }
+    }
+  }
+}
