@@ -1,0 +1,26 @@
+{
+  "components": 42,
+  "ufp": 190,
+  "methods": {
+    "fixed_rate_5h": {
+      "hours": 950,
+      "cost_sar": 125400.0,
+      "weeks_one_developer": 19.8,
+      "overestimate": {
+        "8 h per day": 6.6,
+        "10 h per day": 5.3,
+        "12 h per day": 4.4
+      }
+    },
+    "log_linear": {
+      "hours": 1593.89,
+      "cost_sar": 210392.95,
+      "weeks_one_developer": 33.2,
+      "overestimate": {
+        "8 h per day": 11.1,
+        "10 h per day": 8.9,
+        "12 h per day": 7.4
+      }
+    }
+  }
+}

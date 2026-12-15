@@ -1,0 +1,60 @@
+{
+ "model": {
+  "a": 25.8347006787376,
+  "b": 0.7856285157693857
+ },
+ "log_residual_sd": 0.9268434542529861,
+ "variance_explained_by_size_R2_log": 0.4625581749430977,
+ "theoretical_PRED25_ceiling_size_only_pct": 21.699550784948467,
+ "empirical_training_residuals_within_25pct_pct": 22.05513784461153,
+ "actual_over_model_ratio_p10_p25_p75_p90": [
+  0.30870511774317194,
+  0.5222168290164214,
+  1.9894011859255831,
+  3.1867813931413784
+ ],
+ "projects_60_to_200_ufp": {
+  "n": 158,
+  "hours_per_ufp_p10_p50_p90": [
+   3.0132911392405064,
+   10.12324048227119,
+   28.656770833333344
+  ]
+ },
+ "recent_and_sanad_vs_model": {
+  "Nakhla (2024, 127 UFP)": {
+   "model_h": 1161.479713909724,
+   "actual_h": 1850,
+   "actual_over_model": 1.5927957913036708,
+   "hours_per_point": 14.566929133858268
+  },
+  "Rawasi (2023, 90 EFP proxy)": {
+   "model_h": 886.1598645306158,
+   "actual_h": 760,
+   "actual_over_model": 0.857633064213035,
+   "hours_per_point": 8.444444444444445
+  },
+  "Masar (2025, 134 UFP)": {
+   "model_h": 1211.483824214597,
+   "actual_h": 4300,
+   "actual_over_model": 3.5493664166648555,
+   "hours_per_point": 32.08955223880597
+  },
+  "SANAD low (190, 144 h)": {
+   "model_h": 1593.8859541092945,
+   "actual_h": 144,
+   "actual_over_model": 0.09034523431789133,
+   "hours_per_point": 0.7578947368421053
+  },
+  "SANAD high (190, 216 h)": {
+   "model_h": 1593.8859541092945,
+   "actual_h": 216,
+   "actual_over_model": 0.13551785147683698,
+   "hours_per_point": 1.1368421052631579
+  }
+ },
+ "notes": [
+  "Recent-project hours are provider-reported; Rawasi size is an enhancement proxy.",
+  "SANAD actual effort is reconstructed from calendar time (8-12 h/day, 6 days, 3 weeks); implemented scope is team-reported."
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "source_sha256": "7d870e014101a3d43a3cfbb541de7ae681ba2cc8f93ddc150f3bbd40de4e708f",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "scikit_learn": "1.8.0",
+  "rerun": "all 10 methods / 1010 fold-test records completed",
+  "rounded_score_differences": {
+    "('gbm_monotonic', 'PRED25_fullCV')": -0.060000000000002274,
+    "('gbm_monotonic', 'MAE_fullCV')": 5.9099999999998545,
+    "('gbm_monotonic', 'MAE_test')": -0.9100000000003092,
+    "('gbm_monotonic', 'MdAE_fullCV')": -2.150000000000091,
+    "('gbm_monotonic', 'MdAE_test')": 91.80000000000007,
+    "('gbm_monotonic', 'smallPRED25_fullCV')": 0.10000000000000142,
+    "('gbm_monotonic', 'smallMAE_fullCV')": 0.36999999999989086,
+    "('gbm_monotonic', 'smallMAE_test')": 0.22000000000002728,
+    "('gbm_monotonic', 'smallMdAE_fullCV')": -4.019999999999982,
+    "('gbm_monotonic', 'smallMdAE_test')": 0.4900000000000091
+  },
+  "decision_unchanged": true,
+  "scope": "Source package supplied by the team lead. Team reports that the work was performed by its members; the original package describes tool-assisted preparation. The audit verifies executable results, not individual authorship. Original supplied numerical results retained separately."
+}

@@ -1,0 +1,303 @@
+                    PRED25_trainCV  PRED25_test  ...  smallPRED25_test  MdAE_test
+method                                           ...                             
+baseline_loglinear           21.72         20.0  ...             15.62    1058.76
+smearing                     17.69         17.0  ...             20.31    1392.03
+lad_median                   21.45         24.0  ...             20.31    1026.43
+pred25_shift                 18.15         19.0  ...             14.06    1036.27
+train_upto_1000ufp           21.75         21.0  ...             17.19    1053.24
+local_loglinear              20.72         20.0  ...             14.06    1036.21
+isotonic                     20.47         19.0  ...             14.06     985.87
+analogy_k10                  18.47         17.0  ...             14.06    1151.84
+gbm_monotonic                19.92         20.0  ...             15.62     997.60
+size_plus_resource           21.32         21.0  ...             15.62    1055.68
+
+[10 rows x 7 columns]
+{
+"baseline_loglinear": [
+true,
+{
+"dPRED25_ci": [
+0.0,
+0.0
+],
+"dMAE_ci": [
+0.0,
+0.0
+]
+},
+false
+],
+"smearing": [
+true,
+{
+"dPRED25_ci": [
+-14.000000000000002,
+8.0
+],
+"dMAE_ci": [
+34.09800894798511,
+712.8338425596303
+]
+},
+false
+],
+"lad_median": [
+true,
+{
+"dPRED25_ci": [
+-1.0,
+9.0
+],
+"dMAE_ci": [
+-12.677982950042297,
+25.022476621758738
+]
+},
+false
+],
+"pred25_shift": [
+true,
+{
+"dPRED25_ci": [
+-3.0,
+0.0
+],
+"dMAE_ci": [
+-25.20527355573285,
+18.287773062562437
+]
+},
+false
+],
+"train_upto_1000ufp": [
+true,
+{
+"dPRED25_ci": [
+0.0,
+3.0
+],
+"dMAE_ci": [
+-11.219844509987553,
+7.521044994661793
+]
+},
+false
+],
+"local_loglinear": [
+true,
+{
+"dPRED25_ci": [
+-4.0,
+4.0
+],
+"dMAE_ci": [
+-50.02270284991198,
+73.7540066634552
+]
+},
+false
+],
+"isotonic": [
+false,
+{
+"dPRED25_ci": [
+-6.0,
+4.0
+],
+"dMAE_ci": [
+-225.44523141632934,
+247.29105427103747
+]
+},
+false
+],
+"analogy_k10": [
+false,
+{
+"dPRED25_ci": [
+-12.0,
+6.0
+],
+"dMAE_ci": [
+-106.66129832648961,
+294.17983655791426
+]
+},
+false
+],
+"gbm_monotonic": [
+false,
+{
+"dPRED25_ci": [
+-5.0,
+5.0
+],
+"dMAE_ci": [
+-3.914348062041904,
+381.9338475873507
+]
+},
+false
+],
+"size_plus_resource": [
+true,
+{
+"dPRED25_ci": [
+-2.0,
+5.0
+],
+"dMAE_ci": [
+-14.617187284677309,
+47.85661574184382
+]
+},
+false
+]
+}
+{
+"baseline_loglinear": {
+"Nakhla": 37.217312761636464,
+"Rawasi (proxy)": 16.5999821750812,
+"Masar": 71.82595757640466
+},
+"smearing": {
+"Nakhla": 6.09772649248128,
+"Rawasi (proxy)": 74.3952656184787,
+"Masar": 57.86088882388138
+},
+"lad_median": {
+"Nakhla": 34.910584867105285,
+"Rawasi (proxy)": 21.079740610916005,
+"Masar": 70.79816239811991
+},
+"pred25_shift": {
+"Nakhla": 39.072821585357204,
+"Rawasi (proxy)": 13.153931913643197,
+"Masar": 72.65862636801573
+},
+"train_upto_1000ufp": {
+"Nakhla": 36.96662484706957,
+"Rawasi (proxy)": 17.3378091839362,
+"Masar": 71.72369522217
+},
+"local_loglinear": {
+"Nakhla": 37.59384570735228,
+"Rawasi (proxy)": 17.974193653030703,
+"Masar": 72.07195114119536
+},
+"isotonic": {
+"Nakhla": 37.66462235535328,
+"Rawasi (proxy)": 20.842150424313164,
+"Masar": 70.9652161854887
+},
+"analogy_k10": {
+"Nakhla": 18.96648133848135,
+"Rawasi (proxy)": 51.32765073377733,
+"Masar": 63.38957240103426
+},
+"gbm_monotonic": {
+"Nakhla": 37.65342386567641,
+"Rawasi (proxy)": 19.90830581342948,
+"Masar": 70.96023215846714
+},
+"size_plus_resource": {
+"Nakhla": 37.09679703722911,
+"Rawasi (proxy)": 16.42239218106008,
+"Masar": 71.75673430731726
+}
+}
+{
+"Nakhla": {
+"baseline_h": 1161.4797139097254,
+"baseline_err%": 37.217312761636464,
+"loo_factor": 1.7447217531569639,
+"recalibrated_h": 2026.458922708825,
+"recalibrated_err%": 9.538320146422972
+},
+"Rawasi (proxy)": {
+"baseline_h": 886.1598645306171,
+"baseline_err%": 16.5999821750812,
+"loo_factor": 2.377691294146142,
+"recalibrated_h": 2107.014595116173,
+"recalibrated_err%": 177.23876251528594
+},
+"Masar": {
+"baseline_h": 1211.4838242145993,
+"baseline_err%": 71.82595757640466,
+"loo_factor": 1.16877471531574,
+"recalibrated_h": 1415.9516617560423,
+"recalibrated_err%": 67.07089158706879
+}
+}
+{
+ "model": {
+  "a": 25.8347006787376,
+  "b": 0.7856285157693857
+ },
+ "log_residual_sd": 0.9268434542529861,
+ "variance_explained_by_size_R2_log": 0.4625581749430977,
+ "theoretical_PRED25_ceiling_size_only_pct": 21.699550784948467,
+ "empirical_training_residuals_within_25pct_pct": 22.05513784461153,
+ "actual_over_model_ratio_p10_p25_p75_p90": [
+  0.30870511774317194,
+  0.5222168290164214,
+  1.9894011859255831,
+  3.1867813931413784
+ ],
+ "projects_60_to_200_ufp": {
+  "n": 158,
+  "hours_per_ufp_p10_p50_p90": [
+   3.0132911392405064,
+   10.12324048227119,
+   28.656770833333344
+  ]
+ },
+ "recent_and_sanad_vs_model": {
+  "Nakhla (2024, 127 UFP)": {
+   "model_h": 1161.479713909724,
+   "actual_h": 1850,
+   "actual_over_model": 1.5927957913036708,
+   "hours_per_point": 14.566929133858268
+  },
+  "Rawasi (2023, 90 EFP proxy)": {
+   "model_h": 886.1598645306158,
+   "actual_h": 760,
+   "actual_over_model": 0.857633064213035,
+   "hours_per_point": 8.444444444444445
+  },
+  "Masar (2025, 134 UFP)": {
+   "model_h": 1211.483824214597,
+   "actual_h": 4300,
+   "actual_over_model": 3.5493664166648555,
+   "hours_per_point": 32.08955223880597
+  },
+  "SANAD low (190, 144 h)": {
+   "model_h": 1593.8859541092945,
+   "actual_h": 144,
+   "actual_over_model": 0.09034523431789133,
+   "hours_per_point": 0.7578947368421053
+  },
+  "SANAD high (190, 216 h)": {
+   "model_h": 1593.8859541092945,
+   "actual_h": 216,
+   "actual_over_model": 0.13551785147683698,
+   "hours_per_point": 1.1368421052631579
+  }
+ },
+ "notes": [
+  "Recent-project hours are provider-reported; Rawasi size is an enhancement proxy.",
+  "SANAD actual effort is reconstructed from calendar time (8-12 h/day, 6 days, 3 weeks); implemented scope is team-reported."
+ ]
+}
+| method | PRED25_trainCV | PRED25_fullCV | PRED25_test | MAE_trainCV_h | MAE_test_h | test_dPRED25_95CI | wilcoxon_p | mcnemar_p | increasing_50_300 | meets_decision_rule |
+|---|---|---|---|---|---|---|---|---|---|---|
+| baseline_loglinear | 21.7 | 20.9 | 20.0 | 2454.6 | 2030.5 |  |  |  | True | False |
+| smearing | 17.7 | 18.0 | 17.0 | 2721.1 | 2402.0 | [-14, +8] | 0.012 | 0.720 | True | False |
+| lad_median | 21.4 | 21.4 | 24.0 | 2457.2 | 2036.9 | [-1, +9] | 0.443 | 0.219 | True | False |
+| pred25_shift | 18.1 | 20.1 | 19.0 | 2588.7 | 2027.1 | [-3, +0] | 0.787 | 1.000 | True | False |
+| train_upto_1000ufp | 21.8 | 20.9 | 21.0 | 2448.3 | 2028.7 | [+0, +3] | 0.547 | 1.000 | True | False |
+| local_loglinear | 20.7 | 20.3 | 20.0 | 2498.1 | 2041.3 | [-4, +4] | 0.773 | 1.000 | True | False |
+| isotonic | 20.5 | 19.6 | 19.0 | 2641.8 | 2052.9 | [-6, +4] | 0.114 | 1.000 | False | False |
+| analogy_k10 | 18.5 | 18.3 | 17.0 | 2725.5 | 2121.4 | [-12, +6] | 0.080 | 0.648 | False | False |
+| gbm_monotonic | 19.9 | 19.8 | 20.0 | 2701.4 | 2194.1 | [-5, +5] | 0.021 | 1.000 | False | False |
+| size_plus_resource | 21.3 | 20.6 | 21.0 | 2473.2 | 2046.3 | [-2, +5] | 0.311 | 1.000 | True | False |

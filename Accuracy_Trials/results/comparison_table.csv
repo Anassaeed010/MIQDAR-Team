@@ -1,0 +1,11 @@
+method,description,PRED25_trainCV,PRED25_fullCV,PRED25_test,MAE_trainCV_h,MAE_fullCV_h,MAE_test_h,MdAE_test_h,small_PRED25_test,test_dPRED25_95CI,test_dMAE_95CI_h,wilcoxon_p,mcnemar_p,trainCV_folds_better_PRED25_pct,increasing_50_300,err_Nakhla_pct,err_Rawasi_pct,err_Masar_pct,meets_decision_rule
+baseline_loglinear,Current model: OLS on log effort vs log UFP,21.72,20.88,20.0,2454.63,2384.76,2030.47,1058.76,15.62,,,,,,True,37.2173,16.6,71.826,False
+smearing,Current model + Duan smearing bias correction,17.69,17.97,17.0,2721.1,2585.93,2401.96,1392.03,20.31,"[-14, +8]","[+34, +713]",0.01166822600147663,0.720100131817162,26.0,True,6.0977,74.3953,57.8609,False
+lad_median,Median (LAD) regression in log space,21.45,21.44,24.0,2457.16,2368.88,2036.9,1026.43,20.31,"[-1, +9]","[-13, +25]",0.4432292542614227,0.21875,16.0,True,34.9106,21.0797,70.7982,False
+pred25_shift,"OLS slope, intercept tuned for PRED(25) on training rows",18.15,20.06,19.0,2588.66,2405.22,2027.13,1036.27,14.06,"[-3, +0]","[-25, +18]",0.7872289598153188,1.0,18.0,True,39.0728,13.1539,72.6586,False
+train_upto_1000ufp,"OLS trained only on projects up to 1,000 UFP",21.75,20.91,21.0,2448.26,2380.41,2028.7,1053.24,17.19,"[+0, +3]","[-11, +8]",0.5473663311287948,1.0,18.0,True,36.9666,17.3378,71.7237,False
+local_loglinear,"Locally weighted log-linear (Gaussian, bandwidth 0.75)",20.72,20.3,20.0,2498.08,2401.16,2041.27,1036.21,14.06,"[-4, +4]","[-50, +74]",0.772718038843151,1.0,8.0,True,37.5938,17.9742,72.072,False
+isotonic,Isotonic (monotone step) regression on log size,20.47,19.6,19.0,2641.81,2518.26,2052.93,985.87,14.06,"[-6, +4]","[-225, +247]",0.11373285720115488,1.0,22.0,False,37.6646,20.8422,70.9652,False
+analogy_k10,Analogy: median hours/UFP of 10 nearest projects by size,18.47,18.34,17.0,2725.5,2620.34,2121.45,1151.84,14.06,"[-12, +6]","[-107, +294]",0.07980097300243115,0.6476058959960938,18.0,False,18.9665,51.3277,63.3896,False
+gbm_monotonic,Gradient boosting with increasing constraint on size,19.92,19.74,20.0,2701.44,2578.0,2193.16,1089.4,15.62,"[-5, +5]","[-4, +378]",0.04060622192496985,1.0,16.0,False,37.6493,20.1658,70.9582,False
+size_plus_resource,Log size + China team type (new MIQDAR input needed),21.32,20.62,21.0,2473.25,2403.31,2046.27,1055.68,15.62,"[-2, +5]","[-15, +48]",0.3112558436710462,1.0,16.0,True,37.0968,16.4224,71.7567,False

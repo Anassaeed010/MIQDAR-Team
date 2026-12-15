@@ -5,7 +5,7 @@
 نختبرها بمقارنة نفس النموذج على الجهد الخام وعلى لوغاريتم الجهد.
 
 التصميم:
-- تدريب على 80% من المشاريع (بذرة ثابتة)، المدخل الوحيد AFP لعزل أثر الحجم.
+- تدريب على 80% من المشاريع (بذرة ثابتة)، المدخل الوحيد UFP لعزل أثر الحجم.
 - مسح الحجم من 50 إلى 300 بخطوة 1 (251 قيمة)، وقياس:
     * عدد التقديرات المختلفة (كلما قلّ = درجات أعرض)
     * هل 74 و90 يعطيان نفس الرقم؟
@@ -34,6 +34,8 @@ OUT = Path(__file__).resolve().parent / "out" / "E1"
 OUT.mkdir(parents=True, exist_ok=True)
 
 df = load_china()
+df["UFP"] = df[["Input","Output","Enquiry","File","Interface"]].sum(axis=1)
+df = df.drop(columns=["AFP"])
 train, test = train_test_split(df, test_size=0.2, random_state=SEED)
 SWEEP = np.arange(50, 301)
 
@@ -76,7 +78,7 @@ def models(n_features, afp_index):
 def sweep_frame(cols):
     base = train[cols].median()
     X = pd.DataFrame([base] * len(SWEEP)).reset_index(drop=True)
-    X["AFP"] = SWEEP
+    X["UFP"] = SWEEP
     return X[cols]
 
 
@@ -91,16 +93,16 @@ def analyse(name, pred):
 
 
 results, curves = {}, {}
-for setup, cols in [("size_only", ["AFP"]), ("all_allowed", allowed_inputs(df))]:
+for setup, cols in [("size_only", ["UFP"]), ("all_allowed", allowed_inputs(df))]:
     rows = []
     Xs = sweep_frame(cols)
-    for name, m in models(len(cols), cols.index("AFP")).items():
+    for name, m in models(len(cols), cols.index("UFP")).items():
         m.fit(train[cols], train[TARGET])
         pred = m.predict(Xs)
         rows.append(analyse(name, pred))
         curves[(setup, name)] = pred
     if setup == "size_only":
-        pl = power_law().fit(train[["AFP"]], train[TARGET])
+        pl = power_law().fit(train[["UFP"]], train[TARGET])
         pred = pl.predict(Xs)
         rows.append(analyse("معادلة أسية (log-log)", pred) | {"a": round(float(np.exp(pl.loga)), 2),
                                                              "b": round(float(pl.b), 3)})
@@ -109,15 +111,15 @@ for setup, cols in [("size_only", ["AFP"]), ("all_allowed", allowed_inputs(df))]
 
 # كم مشروع تدريب في المنطقة 50–300 وحول 74–90؟
 coverage = {"train_projects": len(train),
-            "train_50_300": int(train["AFP"].between(50, 300).sum()),
-            "train_70_95": int(train["AFP"].between(70, 95).sum())}
+            "train_50_300": int(train["UFP"].between(50, 300).sum()),
+            "train_70_95": int(train["UFP"].between(70, 95).sum())}
 
 (OUT / "results.json").write_text(json.dumps({"coverage": coverage, "results": results},
                                   ensure_ascii=False, indent=2), encoding="utf-8")
 pd.DataFrame([r | {"setup": s} for s, rs in results.items() for r in rs]).to_csv(
     OUT / "summary.csv", index=False, encoding="utf-8-sig")
 
-# رسم: منحنى التقدير مقابل الحجم (المدخل الوحيد AFP)
+# رسم: منحنى التقدير مقابل الحجم (المدخل الوحيد UFP)
 fig, ax = plt.subplots(figsize=(9, 5))
 labels = {"GB — جهد خام": "GB raw effort", "GB — لوغاريتم الجهد": "GB log effort",
           "HistGB مقيّد — لوغاريتم": "HistGB monotonic (log)",
@@ -126,7 +128,7 @@ for (setup, name), pred in curves.items():
     if setup == "size_only":
         ax.plot(SWEEP, pred, label=labels[name], drawstyle="steps-post" if "GB" in name else "default")
 ax.axvline(74, ls=":", c="grey"); ax.axvline(90, ls=":", c="grey")
-ax.set_xlabel("Size (AFP)"); ax.set_ylabel("Predicted effort (person-hours)")
+ax.set_xlabel("Size (UFP)"); ax.set_ylabel("Predicted effort (person-hours)")
 ax.set_title("E1: predicted effort vs size, trained on China (80%), size as only input")
 ax.legend(); fig.tight_layout(); fig.savefig(OUT / "E1_curves.png", dpi=130)
 

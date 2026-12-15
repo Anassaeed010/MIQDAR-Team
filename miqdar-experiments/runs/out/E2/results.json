@@ -1,0 +1,218 @@
+{
+  "test_projects": 100,
+  "test_small_projects": 64,
+  "holdout": {
+    "الوسيط (خط الأساس)": {
+      "all": {
+        "MAE": 2368.4,
+        "MdAE": 1273.0,
+        "PRED25": 15.0,
+        "SA": 47.2
+      },
+      "small": {
+        "MAE": 1184.3,
+        "MdAE": 1173.5,
+        "PRED25": 15.6,
+        "SA": 67.3
+      }
+    },
+    "المعدل الثابت (وسيط س/نقطة)": {
+      "all": {
+        "MAE": 2300.2,
+        "MdAE": 1230.8,
+        "PRED25": 19.0,
+        "SA": 48.8
+      },
+      "small": {
+        "MAE": 989.3,
+        "MdAE": 687.9,
+        "PRED25": 15.6,
+        "SA": 72.7
+      }
+    },
+    "المعادلة الأسية": {
+      "all": {
+        "MAE": 2030.5,
+        "MdAE": 1058.8,
+        "PRED25": 20.0,
+        "SA": 54.7
+      },
+      "small": {
+        "MAE": 978.1,
+        "MdAE": 724.0,
+        "PRED25": 15.6,
+        "SA": 73.1
+      }
+    },
+    "GB خام — حجم فقط": {
+      "all": {
+        "MAE": 2762.9,
+        "MdAE": 1443.8,
+        "PRED25": 17.0,
+        "SA": 38.3
+      },
+      "small": {
+        "MAE": 1084.0,
+        "MdAE": 940.2,
+        "PRED25": 18.8,
+        "SA": 70.1
+      }
+    },
+    "GB خام — كل المدخلات": {
+      "all": {
+        "MAE": 2669.5,
+        "MdAE": 1403.4,
+        "PRED25": 18.0,
+        "SA": 40.6
+      },
+      "small": {
+        "MAE": 1096.8,
+        "MdAE": 927.5,
+        "PRED25": 18.8,
+        "SA": 69.6
+      }
+    },
+    "GB لوغاريتم — كل المدخلات": {
+      "all": {
+        "MAE": 2154.6,
+        "MdAE": 1139.9,
+        "PRED25": 16.0,
+        "SA": 51.8
+      },
+      "small": {
+        "MAE": 1048.1,
+        "MdAE": 813.7,
+        "PRED25": 18.8,
+        "SA": 70.9
+      }
+    },
+    "HistGB مقيّد — كل المدخلات": {
+      "all": {
+        "MAE": 2313.7,
+        "MdAE": 1281.1,
+        "PRED25": 15.0,
+        "SA": 48.4
+      },
+      "small": {
+        "MAE": 1067.6,
+        "MdAE": 822.7,
+        "PRED25": 15.6,
+        "SA": 70.8
+      }
+    }
+  },
+  "repeated_cv_5x10": {
+    "الوسيط (خط الأساس)": {
+      "all": {
+        "MAE_mean": 3118.8,
+        "MAE_sd": 513.9,
+        "MdAE_mean": 1323.3,
+        "SA_mean": 37.1,
+        "beats_median_MdAE_in_%_of_splits": 0.0
+      },
+      "small": {
+        "MAE_mean": 1378.9,
+        "MAE_sd": 176.5,
+        "MdAE_mean": 1206.3,
+        "SA_mean": 61.4,
+        "beats_median_MdAE_in_%_of_splits": 0.0
+      }
+    },
+    "المعدل الثابت (وسيط س/نقطة)": {
+      "all": {
+        "MAE_mean": 2676.5,
+        "MAE_sd": 398.8,
+        "MdAE_mean": 1110.2,
+        "SA_mean": 45.8,
+        "beats_median_MdAE_in_%_of_splits": 84.0
+      },
+      "small": {
+        "MAE_mean": 1169.1,
+        "MAE_sd": 190.1,
+        "MdAE_mean": 697.0,
+        "SA_mean": 67.3,
+        "beats_median_MdAE_in_%_of_splits": 100.0
+      }
+    },
+    "المعادلة الأسية": {
+      "all": {
+        "MAE_mean": 2384.8,
+        "MAE_sd": 324.9,
+        "MdAE_mean": 959.1,
+        "SA_mean": 51.7,
+        "beats_median_MdAE_in_%_of_splits": 100.0
+      },
+      "small": {
+        "MAE_mean": 1156.1,
+        "MAE_sd": 188.8,
+        "MdAE_mean": 700.2,
+        "SA_mean": 67.7,
+        "beats_median_MdAE_in_%_of_splits": 100.0
+      }
+    },
+    "GB خام — حجم فقط": {
+      "all": {
+        "MAE_mean": 2964.5,
+        "MAE_sd": 415.3,
+        "MdAE_mean": 1278.8,
+        "SA_mean": 40.0,
+        "beats_median_MdAE_in_%_of_splits": 68.0
+      },
+      "small": {
+        "MAE_mean": 1265.4,
+        "MAE_sd": 164.6,
+        "MdAE_mean": 911.7,
+        "SA_mean": 64.6,
+        "beats_median_MdAE_in_%_of_splits": 100.0
+      }
+    },
+    "GB خام — كل المدخلات": {
+      "all": {
+        "MAE_mean": 2816.8,
+        "MAE_sd": 419.4,
+        "MdAE_mean": 1297.2,
+        "SA_mean": 42.9,
+        "beats_median_MdAE_in_%_of_splits": 62.0
+      },
+      "small": {
+        "MAE_mean": 1294.5,
+        "MAE_sd": 172.4,
+        "MdAE_mean": 885.2,
+        "SA_mean": 63.7,
+        "beats_median_MdAE_in_%_of_splits": 94.0
+      }
+    },
+    "GB لوغاريتم — كل المدخلات": {
+      "all": {
+        "MAE_mean": 2553.9,
+        "MAE_sd": 404.0,
+        "MdAE_mean": 1031.7,
+        "SA_mean": 48.4,
+        "beats_median_MdAE_in_%_of_splits": 96.0
+      },
+      "small": {
+        "MAE_mean": 1198.8,
+        "MAE_sd": 189.3,
+        "MdAE_mean": 718.9,
+        "SA_mean": 66.4,
+        "beats_median_MdAE_in_%_of_splits": 100.0
+      }
+    },
+    "HistGB مقيّد — كل المدخلات": {
+      "all": {
+        "MAE_mean": 2661.1,
+        "MAE_sd": 389.7,
+        "MdAE_mean": 1101.6,
+        "SA_mean": 46.2,
+        "beats_median_MdAE_in_%_of_splits": 84.0
+      },
+      "small": {
+        "MAE_mean": 1240.1,
+        "MAE_sd": 191.6,
+        "MdAE_mean": 734.6,
+        "SA_mean": 65.3,
+        "beats_median_MdAE_in_%_of_splits": 100.0
+      }
+    }
+  }
+}

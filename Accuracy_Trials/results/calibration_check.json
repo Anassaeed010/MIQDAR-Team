@@ -1,0 +1,200 @@
+{
+  "scope": "synthetic only; no measured local-company improvement",
+  "seed": 42,
+  "synthetic_rows": 5400,
+  "scoring": "projects 6\u201320 only; history from earlier projects; each scenario n=450",
+  "scenarios": [
+    {
+      "noise_sd": 0.0,
+      "true_factor": 0.5,
+      "default": {
+        "PRED25_pct": 0.0,
+        "MAE_h": 760.853,
+        "n": 450
+      },
+      "geometric": {
+        "PRED25_pct": 100.0,
+        "MAE_h": 0.0,
+        "n": 450
+      },
+      "shrink3": {
+        "PRED25_pct": 86.667,
+        "MAE_h": 126.133,
+        "n": 450
+      }
+    },
+    {
+      "noise_sd": 0.0,
+      "true_factor": 1.0,
+      "default": {
+        "PRED25_pct": 100.0,
+        "MAE_h": 0.0,
+        "n": 450
+      },
+      "geometric": {
+        "PRED25_pct": 100.0,
+        "MAE_h": 0.0,
+        "n": 450
+      },
+      "shrink3": {
+        "PRED25_pct": 100.0,
+        "MAE_h": 0.0,
+        "n": 450
+      }
+    },
+    {
+      "noise_sd": 0.0,
+      "true_factor": 2.0,
+      "default": {
+        "PRED25_pct": 0.0,
+        "MAE_h": 1497.989,
+        "n": 450
+      },
+      "geometric": {
+        "PRED25_pct": 100.0,
+        "MAE_h": 0.0,
+        "n": 450
+      },
+      "shrink3": {
+        "PRED25_pct": 100.0,
+        "MAE_h": 419.469,
+        "n": 450
+      }
+    },
+    {
+      "noise_sd": 0.35,
+      "true_factor": 0.5,
+      "default": {
+        "PRED25_pct": 7.333,
+        "MAE_h": 683.034,
+        "n": 450
+      },
+      "geometric": {
+        "PRED25_pct": 53.111,
+        "MAE_h": 219.411,
+        "n": 450
+      },
+      "shrink3": {
+        "PRED25_pct": 45.778,
+        "MAE_h": 239.264,
+        "n": 450
+      }
+    },
+    {
+      "noise_sd": 0.35,
+      "true_factor": 1.0,
+      "default": {
+        "PRED25_pct": 55.778,
+        "MAE_h": 412.758,
+        "n": 450
+      },
+      "geometric": {
+        "PRED25_pct": 53.556,
+        "MAE_h": 429.852,
+        "n": 450
+      },
+      "shrink3": {
+        "PRED25_pct": 54.444,
+        "MAE_h": 423.774,
+        "n": 450
+      }
+    },
+    {
+      "noise_sd": 0.35,
+      "true_factor": 2.0,
+      "default": {
+        "PRED25_pct": 10.222,
+        "MAE_h": 1699.829,
+        "n": 450
+      },
+      "geometric": {
+        "PRED25_pct": 52.222,
+        "MAE_h": 881.77,
+        "n": 450
+      },
+      "shrink3": {
+        "PRED25_pct": 51.111,
+        "MAE_h": 934.494,
+        "n": 450
+      }
+    },
+    {
+      "noise_sd": 0.93,
+      "true_factor": 0.5,
+      "default": {
+        "PRED25_pct": 15.111,
+        "MAE_h": 973.522,
+        "n": 450
+      },
+      "geometric": {
+        "PRED25_pct": 18.667,
+        "MAE_h": 809.215,
+        "n": 450
+      },
+      "shrink3": {
+        "PRED25_pct": 18.667,
+        "MAE_h": 808.053,
+        "n": 450
+      }
+    },
+    {
+      "noise_sd": 0.93,
+      "true_factor": 1.0,
+      "default": {
+        "PRED25_pct": 24.222,
+        "MAE_h": 1684.083,
+        "n": 450
+      },
+      "geometric": {
+        "PRED25_pct": 20.889,
+        "MAE_h": 1748.304,
+        "n": 450
+      },
+      "shrink3": {
+        "PRED25_pct": 22.0,
+        "MAE_h": 1724.192,
+        "n": 450
+      }
+    },
+    {
+      "noise_sd": 0.93,
+      "true_factor": 2.0,
+      "default": {
+        "PRED25_pct": 18.444,
+        "MAE_h": 3016.742,
+        "n": 450
+      },
+      "geometric": {
+        "PRED25_pct": 24.667,
+        "MAE_h": 2772.385,
+        "n": 450
+      },
+      "shrink3": {
+        "PRED25_pct": 22.889,
+        "MAE_h": 2728.177,
+        "n": 450
+      }
+    }
+  ],
+  "mixed_project_diagnostic": [
+    {
+      "case": "Nakhla",
+      "baseline_APE_pct": 37.22,
+      "geometric_APE_pct": 9.54,
+      "shrink3_APE_pct": 21.56
+    },
+    {
+      "case": "Rawasi (EFP proxy)",
+      "baseline_APE_pct": 16.6,
+      "geometric_APE_pct": 177.24,
+      "shrink3_APE_pct": 64.88
+    },
+    {
+      "case": "Masar",
+      "baseline_APE_pct": 71.83,
+      "geometric_APE_pct": 67.07,
+      "shrink3_APE_pct": 70.01
+    }
+  ],
+  "checks": "passed: fallback, exact factor, shrinkage, increasing estimate, invalid input rejection"
+}

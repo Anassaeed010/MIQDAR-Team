@@ -1,8 +1,8 @@
 ﻿model,distinct_values_50_300,pred_74,pred_90,same_74_90,change_74_to_90_pct,decreases_when_size_grows,setup,a,b
-GB — جهد خام,31,1388.0,1388.0,True,0.0,11,size_only,,
-GB — لوغاريتم الجهد,79,1245.1,810.2,False,-34.9,33,size_only,,
-HistGB مقيّد — لوغاريتم,11,904.7,904.7,True,0.0,0,size_only,,
-معادلة أسية (log-log),251,756.6,881.4,False,16.5,0,size_only,26.35,0.78
-GB — جهد خام,8,1366.8,1366.8,True,0.0,1,all_allowed,,
-GB — لوغاريتم الجهد,19,1159.6,1159.6,True,0.0,4,all_allowed,,
-HistGB مقيّد — لوغاريتم,22,798.5,808.3,False,1.2,0,all_allowed,,
+GB — جهد خام,25,1370.3,1370.3,True,0.0,10,size_only,,
+GB — لوغاريتم الجهد,73,931.4,1205.2,False,29.4,31,size_only,,
+HistGB مقيّد — لوغاريتم,14,867.8,913.0,False,5.2,0,size_only,,
+معادلة أسية (log-log),251,759.8,886.2,False,16.6,0,size_only,25.83,0.786
+GB — جهد خام,4,1640.6,1640.6,True,0.0,0,all_allowed,,
+GB — لوغاريتم الجهد,17,1239.7,1279.3,False,3.2,5,all_allowed,,
+HistGB مقيّد — لوغاريتم,16,955.4,969.3,False,1.5,0,all_allowed,,

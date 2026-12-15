@@ -32,6 +32,8 @@ from data import load_china, allowed_inputs, TARGET, SEED
 OUT = Path(__file__).resolve().parent / "out" / "E2"
 OUT.mkdir(parents=True, exist_ok=True)
 df = load_china()
+df["UFP"] = df[["Input","Output","Enquiry","File","Interface"]].sum(axis=1)
+df = df.drop(columns=["AFP"])
 ALL = allowed_inputs(df)
 SMALL = 300
 
@@ -43,14 +45,14 @@ class Median:
 
 
 class ConstantRate:
-    def fit(self, tr): self.r = (tr[TARGET] / tr["AFP"]).median(); return self
-    def predict(self, X): return X["AFP"].to_numpy() * self.r
+    def fit(self, tr): self.r = (tr[TARGET] / tr["UFP"]).median(); return self
+    def predict(self, X): return X["UFP"].to_numpy() * self.r
 
 
 class PowerLaw:
     def fit(self, tr):
-        self.b, self.loga = np.polyfit(np.log(tr["AFP"]), np.log(tr[TARGET]), 1); return self
-    def predict(self, X): return np.exp(self.loga) * X["AFP"].to_numpy() ** self.b
+        self.b, self.loga = np.polyfit(np.log(tr["UFP"]), np.log(tr[TARGET]), 1); return self
+    def predict(self, X): return np.exp(self.loga) * X["UFP"].to_numpy() ** self.b
 
 
 class Tree:
@@ -66,14 +68,14 @@ class Tree:
 def gb(cols): return GradientBoostingRegressor(random_state=SEED)
 def hgb_mono(cols):
     return HistGradientBoostingRegressor(random_state=SEED,
-                                         monotonic_cst=[1 if c == "AFP" else 0 for c in cols])
+                                         monotonic_cst=[1 if c == "UFP" else 0 for c in cols])
 
 
 MODELS = {
     "الوسيط (خط الأساس)": lambda: Median(),
     "المعدل الثابت (وسيط س/نقطة)": lambda: ConstantRate(),
     "المعادلة الأسية": lambda: PowerLaw(),
-    "GB خام — حجم فقط": lambda: Tree(gb, ["AFP"], False),
+    "GB خام — حجم فقط": lambda: Tree(gb, ["UFP"], False),
     "GB خام — كل المدخلات": lambda: Tree(gb, ALL, False),
     "GB لوغاريتم — كل المدخلات": lambda: Tree(gb, ALL, True),
     "HistGB مقيّد — كل المدخلات": lambda: Tree(hgb_mono, ALL, True),
@@ -100,7 +102,7 @@ def evaluate(tr, te, rng):
     for name, make in MODELS.items():
         p = make().fit(tr).predict(te)
         y = te[TARGET].to_numpy()
-        small = te["AFP"].to_numpy() <= SMALL
+        small = te["UFP"].to_numpy() <= SMALL
         rows[name] = {
             "all": metrics(y, p, random_guess_mae(y, tr[TARGET].to_numpy(), rng)),
             "small": metrics(y[small], p[small],
@@ -135,7 +137,7 @@ for name in MODELS:
 # ---------- الحفظ ----------
 def r(x): return {k: (round(v, 1) if isinstance(v, float) else v) for k, v in x.items()}
 
-out = {"test_projects": len(te), "test_small_projects": int((te["AFP"] <= SMALL).sum()),
+out = {"test_projects": len(te), "test_small_projects": int((te["UFP"] <= SMALL).sum()),
        "holdout": {n: {p: r(v) for p, v in d.items()} for n, d in holdout.items()},
        "repeated_cv_5x10": {n: {p: r(v) for p, v in d.items()} for n, d in cv.items()}}
 (OUT / "results.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
